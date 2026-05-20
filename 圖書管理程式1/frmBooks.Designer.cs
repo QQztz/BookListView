@@ -50,7 +50,7 @@
             this.lvwBooks.LargeImageList = this.imgL;
             this.lvwBooks.Location = new System.Drawing.Point(12, 12);
             this.lvwBooks.Name = "lvwBooks";
-            this.lvwBooks.Size = new System.Drawing.Size(280, 253);
+            this.lvwBooks.Size = new System.Drawing.Size(379, 270);
             this.lvwBooks.SmallImageList = this.imgS;
             this.lvwBooks.TabIndex = 0;
             this.lvwBooks.UseCompatibleStateImageBehavior = false;
@@ -61,9 +61,9 @@
             this.pnlTools.Controls.Add(this.grpBorrow);
             this.pnlTools.Controls.Add(this.grpView);
             this.pnlTools.Dock = System.Windows.Forms.DockStyle.Right;
-            this.pnlTools.Location = new System.Drawing.Point(298, 0);
+            this.pnlTools.Location = new System.Drawing.Point(397, 0);
             this.pnlTools.Name = "pnlTools";
-            this.pnlTools.Size = new System.Drawing.Size(302, 277);
+            this.pnlTools.Size = new System.Drawing.Size(302, 294);
             this.pnlTools.TabIndex = 1;
             // 
             // grpView
@@ -83,7 +83,7 @@
             this.grpBorrow.Dock = System.Windows.Forms.DockStyle.Fill;
             this.grpBorrow.Location = new System.Drawing.Point(0, 55);
             this.grpBorrow.Name = "grpBorrow";
-            this.grpBorrow.Size = new System.Drawing.Size(302, 222);
+            this.grpBorrow.Size = new System.Drawing.Size(302, 239);
             this.grpBorrow.TabIndex = 1;
             this.grpBorrow.TabStop = false;
             this.grpBorrow.Text = "借書清單:";
@@ -104,7 +104,7 @@
             this.lstBorrow.ItemHeight = 12;
             this.lstBorrow.Location = new System.Drawing.Point(3, 18);
             this.lstBorrow.Name = "lstBorrow";
-            this.lstBorrow.Size = new System.Drawing.Size(296, 201);
+            this.lstBorrow.Size = new System.Drawing.Size(296, 218);
             this.lstBorrow.TabIndex = 0;
             // 
             // imgL
@@ -137,7 +137,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(600, 277);
+            this.ClientSize = new System.Drawing.Size(699, 294);
             this.Controls.Add(this.pnlTools);
             this.Controls.Add(this.lvwBooks);
             this.Name = "frmBooks";
